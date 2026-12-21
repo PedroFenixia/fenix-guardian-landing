@@ -436,13 +436,13 @@ const Signatures = () => {
       name: "Jose J. Antón",
       role: "Co-Founder",
       email: "jose@fenixia.tech",
-      phone: "+34 966 10 10 29",
+      phone: "+34 865 456 254",
     },
     {
       name: "Izhar Sanz",
       role: "Co-Founder",
       email: "izhar@fenixia.tech",
-      phone: "+34 966 10 10 29",
+      phone: "+34 865 456 254",
     },
   ];
 

@@ -180,7 +180,7 @@ INFORMACIÓN DE LA EMPRESA:
 - Nombre: Fenix IA Solutions SL
 - Ubicación: C/ La Paz, 83, 03320 Torrellano-Elche, Alicante, España
 - Email: contacto@fenixia.tech
-- Teléfono: +34 966 10 10 29
+- Teléfono: +34 865 456 254
 
 SERVICIOS PRINCIPALES:
 1. Automatización de Procesos: Integración de IA en flujos de trabajo empresariales
