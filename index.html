@@ -66,6 +66,13 @@ footer .fx-products li{min-width:0;overflow-wrap:anywhere}
 @media(max-width:640px){footer.pie>.envoltura.fx-family{grid-template-columns:1fr}}
 @media(max-width:345px){footer ul.fx-products,footer .fx-contact{grid-template-columns:1fr}}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Fenix Guardian · Medir el trabajo del equipo sin vigilar a nadie (en desarrollo)", "url": "https://guardian.fenixia.tech/", "inLanguage": "es", "publisher": {"@type": "Organization", "name": "FENIX IA", "url": "https://fenixia.tech/"}}</script>
+<style>
+a:is([href^="mailto:"],[href="tel:+34865456254"],[href="https://wa.me/34865456254"]){text-decoration:none!important}
+a[href="tel:+34865456254"]{white-space:nowrap!important;hyphens:none}
+.fx-canales{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-top:8px;text-align:left}
+.fx-canales a{color:inherit;font-weight:600}
+.fx-canales a:hover, a[href^="mailto:"]:hover{opacity:.85}
+</style>
 </head>
 <body class="tema-guardian">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -93,7 +100,7 @@ footer .fx-products li{min-width:0;overflow-wrap:anywhere}
 </figure>
 </div></section>
 <section class="bloque" id="idea"><div class="envoltura"><div class="rasgos"><div><h2>Lo que estamos construyendo</h2></div><ul><li><strong>Equipos, no personas</strong><span>Métricas por equipo y por proyecto. Nada de clasificar a nadie.</span></li><li><strong>Dónde se atasca el trabajo</strong><span>Qué tareas llevan demasiado tiempo y en qué paso se quedan paradas.</span></li><li><strong>Carga de trabajo</strong><span>Quién está al límite y quién tiene margen, antes de que alguien se queme.</span></li><li><strong>Con lo que ya usáis</strong><span>Sin instalar nada en los ordenadores: a partir de las herramientas de trabajo del equipo.</span></li></ul></div></div></section><section class="bloque" id="preguntas"><div class="envoltura"><div class="bloque-cab"><h2>Preguntas</h2></div><div class="preguntas"><details><summary>¿Cuándo estará disponible?</summary><p>Todavía no tenemos fecha. Si te apuntas, te escribimos en cuanto haya algo que probar.</p></details><details><summary>¿Puedo participar en las pruebas?</summary><p>Sí. Buscamos algunas empresas que quieran probarlo pronto y contarnos qué les sirve y qué no.</p></details><details><summary>¿Cuánto costará?</summary><p>Aún no está decidido.</p></details></div></div></section>
-<section class="final con-formulario" id="contacto"><div class="envoltura"><div><h2>¿Te avisamos cuando esté?</h2><p>Déjanos tu email. Nada de publicidad: solo te escribimos cuando Guardian se pueda probar.</p><p class="otra-via">También en <a href="mailto:contacto@fenixia.tech">contacto@fenixia.tech</a> o en el <a href="tel:+34865456254">865 456 254</a>.</p></div><div><form class="formulario" id="form-contacto" novalidate><label>Nombre<input name="nombre" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label><label>Empresa<input name="empresa" autocomplete="organization"></label><label>Teléfono<input name="telefono" type="tel" autocomplete="tel"></label><label class="ancho">Qué te interesa<select name="interes"><option value="">Elige una opción</option><option>Quiero probarlo antes que nadie</option><option>Solo avisadme cuando esté</option></select></label><label class="ancho">Cuéntanos (opcional)<textarea name="mensaje" maxlength="1500"></textarea></label><input class="trampa" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><label class="casilla ancho"><input type="checkbox" name="privacidad" required> <span>He leído la <a href="https://fenixia.tech/privacidad/?desde=guardian" target="_blank" rel="noopener">política de privacidad</a> y acepto que me contactéis por esta solicitud.</span></label><label class="casilla ancho"><input type="checkbox" name="comerciales"> <span>Quiero recibir por email novedades y ofertas de FENIX IA. Opcional; puedes darte de baja cuando quieras.</span></label><p class="form-aviso error" id="form-error" role="alert" hidden></p><button class="boton" type="submit">Avísame cuando esté</button></form><div class="form-ok" id="form-ok" role="status" hidden><strong>Recibido.</strong>Te escribimos en menos de 24 horas.</div></div></div></section>
+<section class="final con-formulario" id="contacto"><div class="envoltura"><div><h2>¿Te avisamos cuando esté?</h2><p>Déjanos tu email. Nada de publicidad: solo te escribimos cuando Guardian se pueda probar.</p><p class="otra-via"><a href="mailto:contacto@fenixia.tech">contacto@fenixia.tech</a><span class="fx-canales"><a href="tel:+34865456254">Llamar al 865 456 254</a><a href="https://wa.me/34865456254" aria-label="WhatsApp al 865 456 254">WhatsApp</a></span></p></div><div><form class="formulario" id="form-contacto" novalidate><label>Nombre<input name="nombre" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label><label>Empresa<input name="empresa" autocomplete="organization"></label><label>Teléfono<input name="telefono" type="tel" autocomplete="tel"></label><label class="ancho">Qué te interesa<select name="interes"><option value="">Elige una opción</option><option>Quiero probarlo antes que nadie</option><option>Solo avisadme cuando esté</option></select></label><label class="ancho">Cuéntanos (opcional)<textarea name="mensaje" maxlength="1500"></textarea></label><input class="trampa" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><label class="casilla ancho"><input type="checkbox" name="privacidad" required> <span>He leído la <a href="https://fenixia.tech/privacidad/?desde=guardian" target="_blank" rel="noopener">política de privacidad</a> y acepto que me contactéis por esta solicitud.</span></label><label class="casilla ancho"><input type="checkbox" name="comerciales"> <span>Quiero recibir por email novedades y ofertas de FENIX IA. Opcional; puedes darte de baja cuando quieras.</span></label><p class="form-aviso error" id="form-error" role="alert" hidden></p><button class="boton" type="submit">Avísame cuando esté</button></form><div class="form-ok" id="form-ok" role="status" hidden><strong>Recibido.</strong>Te escribimos en menos de 24 horas.</div></div></div></section>
 </main>
 <footer class="pie"><div class="envoltura fx-family">
   <div>
@@ -109,7 +116,7 @@ footer .fx-products li{min-width:0;overflow-wrap:anywhere}
   </ul></div>
   <div><h4>Contacto</h4><ul>
     <li><a href="mailto:contacto@fenixia.tech">contacto@fenixia.tech</a></li>
-    <li><a href="tel:+34865456254">865 456 254</a></li>
+    <li><a href="tel:+34865456254">Llamar al 865 456 254</a></li><li><a href="https://wa.me/34865456254" aria-label="WhatsApp al 865 456 254">WhatsApp</a></li>
     <li>C/ La Paz 83, 03320 Elx (Alicante)</li>
     <li><a href="https://www.linkedin.com/company/fenixiasolutions" target="_blank" rel="noopener">LinkedIn</a></li>
   </ul></div>
@@ -139,7 +146,7 @@ footer .fx-products li{min-width:0;overflow-wrap:anywhere}
       if (window.umami) window.umami.track('lead_enviado', { interes: d.interes || '' });
     } catch (e) {
       b.disabled = false; b.textContent = t;
-      err.innerHTML = 'No se ha podido enviar. Escríbenos a <a href="mailto:contacto@fenixia.tech">contacto@fenixia.tech</a> o llama al 865 456 254.'; err.hidden = false;
+      err.innerHTML = 'No se ha podido enviar. Escríbenos a <a href="mailto:contacto@fenixia.tech">contacto@fenixia.tech</a>.<span class="fx-canales"><a href="tel:+34865456254">Llamar al 865 456 254</a><a href="https://wa.me/34865456254" aria-label="WhatsApp al 865 456 254">WhatsApp</a></span>'; err.hidden = false;
     }
   });
 </script>
