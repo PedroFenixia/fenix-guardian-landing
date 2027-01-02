@@ -48,7 +48,8 @@ p { margin: 0; }
 .nav .envoltura { display: flex; align-items: center; gap: 28px; height: 68px; }
 .marca { white-space: nowrap; display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--tinta); font-weight: 600; font-size: 1.12rem; letter-spacing: -.02em; }
 .marca img { width: 34px; height: 34px; }
-.marca b { color: var(--acento-osc); font-weight: 700; }
+.marca span { color: var(--acento-osc); }
+.marca b { color: var(--tinta); font-weight: 700; }
 .nav-enlaces { display: flex; gap: 24px; margin-left: auto; }
 .nav-enlaces a { color: var(--tinta-2); text-decoration: none; font-size: var(--t-s); font-weight: 500; }
 .nav-enlaces a:hover { color: var(--tinta); }
